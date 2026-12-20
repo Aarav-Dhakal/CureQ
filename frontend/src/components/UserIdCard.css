@@ -1,0 +1,164 @@
+.id-card {
+  background-color: #ffffff;
+  border-radius: 14px;
+  border: 1px solid #cbd5e1;
+  overflow: hidden;
+  max-width: 560px;
+  box-shadow: 0 8px 22px rgba(15, 23, 42, 0.08);
+}
+
+.id-card-header {
+  padding: 14px 18px;
+  color: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.id-card-patient .id-card-header {
+  background-color: #0d9488;
+}
+
+.id-card-doctor .id-card-header {
+  background-color: #0f172a;
+}
+
+.id-card-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.id-card-logo {
+  width: 36px;
+  height: 36px;
+  border-radius: 6px;
+  object-fit: cover;
+  background-color: #ffffff;
+}
+
+.id-card-brand h4 {
+  font-size: 16px;
+  line-height: 1.1;
+}
+
+.id-card-brand span {
+  font-size: 11px;
+  letter-spacing: 0.6px;
+  opacity: 0.9;
+}
+
+.id-card-number {
+  background-color: rgba(255, 255, 255, 0.18);
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.id-card-body {
+  padding: 20px 18px;
+  display: flex;
+  gap: 18px;
+  align-items: flex-start;
+}
+
+.id-card-photo-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  min-width: 96px;
+}
+
+.id-card-photo,
+.id-card-avatar {
+  width: 92px;
+  height: 92px;
+  border-radius: 12px;
+  object-fit: cover;
+  border: 2px solid #e2e8f0;
+}
+
+.id-card-avatar {
+  background-color: #f0fdfa;
+  color: #0d9488;
+  font-size: 28px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.id-status-pill {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+
+.status-approved {
+  background-color: #dcfce7;
+  color: #15803d;
+}
+
+.status-pending {
+  background-color: #fef3c7;
+  color: #b45309;
+}
+
+.status-rejected {
+  background-color: #fee2e2;
+  color: #b91c1c;
+}
+
+.id-card-details {
+  flex: 1;
+}
+
+.id-card-details h3 {
+  font-size: 20px;
+  color: #0f172a;
+  margin-bottom: 2px;
+}
+
+.id-card-role-line {
+  font-size: 13px;
+  color: #0d9488;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.id-card-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px 14px;
+}
+
+.id-label {
+  display: block;
+  font-size: 11px;
+  color: #64748b;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.id-value {
+  display: block;
+  font-size: 13px;
+  color: #1e293b;
+  font-weight: 500;
+  word-break: break-word;
+}
+
+@media (max-width: 560px) {
+  .id-card-body {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .id-card-grid {
+    grid-template-columns: 1fr;
+  }
+}

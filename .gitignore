@@ -39,3 +39,6 @@ frontend/build/
 # OS
 Thumbs.db
 Desktop.ini
+
+# Uploaded user verification documents and profile photos (never commit user files)
+backend/uploads/

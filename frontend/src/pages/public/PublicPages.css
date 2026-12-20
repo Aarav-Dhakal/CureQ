@@ -1,0 +1,147 @@
+.public-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 36px 20px;
+}
+
+.hero-card {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 40px 32px;
+  margin-bottom: 34px;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
+}
+
+.hero-pill {
+  display: inline-block;
+  background-color: #ccfbf1;
+  color: #0f766e;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 999px;
+  margin-bottom: 12px;
+}
+
+.hero-card h1 {
+  font-size: 34px;
+  color: #0f172a;
+  line-height: 1.2;
+  margin-bottom: 12px;
+}
+
+.hero-card p {
+  font-size: 16px;
+  color: #475569;
+  max-width: 660px;
+  margin-bottom: 22px;
+}
+
+.hero-btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.public-btn-primary {
+  display: inline-block;
+  padding: 10px 18px;
+  background-color: #0d9488;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.public-btn-primary:hover {
+  background-color: #0f766e;
+}
+
+.public-btn-outline {
+  display: inline-block;
+  padding: 10px 18px;
+  background-color: #ffffff;
+  color: #0d9488;
+  border: 1px solid #0d9488;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.public-btn-outline:hover {
+  background-color: #f0fdfa;
+}
+
+.public-heading {
+  font-size: 28px;
+  color: #0f172a;
+  margin-bottom: 8px;
+}
+
+.public-subtext {
+  font-size: 15px;
+  color: #64748b;
+  margin-bottom: 24px;
+}
+
+.public-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.public-card {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 22px;
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+}
+
+.public-card h3 {
+  font-size: 18px;
+  color: #0f172a;
+  margin-bottom: 8px;
+}
+
+.public-card p {
+  font-size: 15px;
+  color: #475569;
+}
+
+.public-icon {
+  color: #0d9488;
+  margin-bottom: 10px;
+}
+
+.contact-info-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 12px;
+  color: #334155;
+  font-size: 15px;
+}
+
+.contact-info-list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+@media (max-width: 768px) {
+  .hero-card h1 {
+    font-size: 26px;
+  }
+
+  .public-grid-2 {
+    grid-template-columns: 1fr;
+  }
+}
